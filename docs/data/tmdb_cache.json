@@ -174,6 +174,13 @@
     "posterJa": "https://image.tmdb.org/t/p/w342/cwdkIY8ry5NbXIhAzqIeNaQHIsL.jpg",
     "titleJa": "aespa: Amazon Music Live"
   },
+  "movie/1593": {
+    "backdropJa": "https://image.tmdb.org/t/p/w780/1ZVlzOBYCggLzvVYHK7Im6LohjC.jpg",
+    "fetchedAt": 1796510001,
+    "overviewJa": "ニューヨークで暮らす失業中のラリーは前妻がが再婚すると知り動揺する。愛する息子ニッキーとのきずなを保つために、ラリーは自然史博物館の深夜勤務の夜警員の仕事を引き受け、真夜中に警備を始める。ある夜、展示物が魔法を使ったように生き返り、ローマのグラディエーターやカウボーイたちがジオラマから飛び出して戦いを始める。",
+    "posterJa": "https://image.tmdb.org/t/p/w342/az6rg3Ee0c5fZrPPHhxlafTioIs.jpg",
+    "titleJa": "ナイト ミュージアム"
+  },
   "movie/16296": {
     "backdropJa": "https://image.tmdb.org/t/p/w780/ibFzbRVlVUTWBf4IZ8Osm9xSgWm.jpg",
     "fetchedAt": 1795819436,
@@ -187,6 +194,13 @@
     "overviewJa": "リンカーン・ホークは放浪のコンボイ・トラッカー。彼は10年前、義父ジェイソンとの確執から追い出されるように家を出た。そのホークが陸軍幼年学校を卒業した12歳になる息子マイケルをトラックで迎えに行った。病気の妻クリスティーナたっての願いでマイケルとともに病院に来てほしいというのだ。マイケルは教養もなく野卑な父に拒否反応を示すが、旅を通して父の家族に対する思いに触れ、徐々に心を開いていく。そんな2人に、義父ジェイソンが孫の奪回のために雇った男たちが襲いかかる……。",
     "posterJa": "https://image.tmdb.org/t/p/w342/fZ2QAFkP6yTQM7aGdFxJSQJzDor.jpg",
     "titleJa": "オーバー・ザ・トップ"
+  },
+  "movie/18360": {
+    "backdropJa": "https://image.tmdb.org/t/p/w780/zdhICEDUlBTQ43fQMa2KJt8fDFX.jpg",
+    "fetchedAt": 1796510001,
+    "overviewJa": "警備員として夜のニューヨーク自然史博物館を平和に戻して以来、ビジネスも息子との関係も良好なラリー。ある日、スミソニアン博物館の展示物から、助けを求める電話が舞いこむ。何と、世界征服を企むエジプト王ファラオが、歴史上の有名戦士たちを率いて戦いを始めようとしているとのことだっだ。",
+    "posterJa": "https://image.tmdb.org/t/p/w342/6TCWeHzKDlVhUEphAS0WK1Al2mL.jpg",
+    "titleJa": "ナイト ミュージアム2"
   },
   "movie/18450": {
     "backdropJa": "https://image.tmdb.org/t/p/w780/AvAsOjV1ibvFT7HnQwOKB2BglHV.jpg",
@@ -733,6 +747,13 @@
     "overviewJa": "恋愛に悩む10組20人の男女が、初対面の相手と結婚する実験的番組。専門家や神経心理療法士が独自の理論で2人をマッチングし、出会ったその日から結婚生活を送らせる。お互いを知ることから始めることになった夫婦は、「交際0日間」という特異な結婚から、真実の愛を実感できるのか？",
     "posterJa": "https://image.tmdb.org/t/p/w342/2F0ADv2beVB4tRG0qx7YlWMvnDN.jpg",
     "titleJa": "マッチングの神様 -結婚実験リアリティ-"
+  },
+  "tv/65336": {
+    "backdropJa": "https://image.tmdb.org/t/p/w780/mLzJpP9YRexGbvgiqunirAM5HAA.jpg",
+    "fetchedAt": 1796510001,
+    "overviewJa": "これは、様々な人間が何かを取り戻していく、優しい物語。そして、戦いの物語。主人公・桐山零は、幼い頃に事故で家族を失い、心に深い孤独を負う17歳のプロの将棋棋士。東京の下町に一人で暮らす零は、あかり・ひなた・モモという3姉妹と出会い、少しずつ変わり始めていく――。",
+    "posterJa": "https://image.tmdb.org/t/p/w342/4LTg5dLXnHwbNcFyOTnXvMpSs4q.jpg",
+    "titleJa": "３月のライオン"
   },
   "tv/65725": {
     "backdropJa": "https://image.tmdb.org/t/p/w780/9P7SFSm4oX1VHzpQMCYlHCrnV5K.jpg",
