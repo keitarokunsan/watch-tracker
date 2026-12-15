@@ -1,10 +1,6 @@
 {
-  "updatedAt": "2026-12-15T08:00:49.650915+09:00",
+  "updatedAt": "2026-12-16T07:57:53.683057+09:00",
   "seen": {
-    "928420": {
-      "title": "マジック・マイク ラストダンス",
-      "expiresDate": "2026-12-15"
-    },
     "8859926": {
       "title": "ノスフェラトゥ",
       "expiresDate": "2026-12-20"
@@ -15,7 +11,5 @@
     }
   },
   "watchlistMilestones": {},
-  "urgentNotified": [
-    "928420"
-  ]
+  "urgentNotified": []
 }
