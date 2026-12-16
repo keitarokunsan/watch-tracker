@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-16T07:57:53.683057+09:00",
+  "updatedAt": "2026-12-17T07:22:40.945366+09:00",
   "seen": {
     "8859926": {
       "title": "ノスフェラトゥ",
@@ -11,5 +11,7 @@
     }
   },
   "watchlistMilestones": {},
-  "urgentNotified": []
+  "urgentNotified": [
+    "8859926"
+  ]
 }
