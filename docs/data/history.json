@@ -1,10 +1,6 @@
 {
-  "updatedAt": "2026-12-20T07:15:20.422954+09:00",
+  "updatedAt": "2026-12-21T07:29:32.228592+09:00",
   "seen": {
-    "1863938": {
-      "title": "ザ・スーパーマリオブラザーズ・ムービー",
-      "expiresDate": "2026-12-20"
-    },
     "14625514": {
       "title": "バッドガイズ 2",
       "expiresDate": "2026-12-29"
@@ -103,7 +99,5 @@
     }
   },
   "watchlistMilestones": {},
-  "urgentNotified": [
-    "1863938"
-  ]
+  "urgentNotified": []
 }
