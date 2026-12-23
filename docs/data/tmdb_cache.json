@@ -48,6 +48,20 @@
     "posterJa": "https://image.tmdb.org/t/p/w342/8lu4fcuolvlNdq6RmJgoD7AgKM8.jpg",
     "titleJa": "L'insegnante viene a casa"
   },
+  "movie/10849": {
+    "backdropJa": "https://image.tmdb.org/t/p/w780/afbfZtBOZIfxlzzvHCOfauI6pna.jpg",
+    "fetchedAt": 1798064806,
+    "overviewJa": "大恐慌時代のアメリカ、ニュージャージー。とある映画に夢中になり、何度も映画館に通うセシリア。ある日、映画の中の主人公がスクリーンの中から語りかけてきて……。ウディ・アレンが奇想天外なアイディアを詰め込んだロマンティック・ファンタジー。",
+    "posterJa": "https://image.tmdb.org/t/p/w342/roQe0DDZ0nLqtLzDSa9ugiL3XSR.jpg",
+    "titleJa": "カイロの紫のバラ"
+  },
+  "movie/11115": {
+    "backdropJa": "https://image.tmdb.org/t/p/w780/cDl0eV8ihSYgMUoXN6OTFLWPxYY.jpg",
+    "fetchedAt": 1798064806,
+    "overviewJa": "",
+    "posterJa": "https://image.tmdb.org/t/p/w342/zm1FN17vlQb3h5RdQfjPzNvDLWe.jpg",
+    "titleJa": "Deal"
+  },
   "movie/1125": {
     "backdropJa": "https://image.tmdb.org/t/p/w780/8wYluVq5AVXhnFFMhUYD9D4rTz5.jpg",
     "fetchedAt": 1795674591,
@@ -174,6 +188,20 @@
     "posterJa": "https://image.tmdb.org/t/p/w342/ymfonO9r60zjIIl2eos3wGuPj66.jpg",
     "titleJa": "チャチャ"
   },
+  "movie/1367": {
+    "backdropJa": "https://image.tmdb.org/t/p/w780/78jvhi792WFjk1zSwqpfDOudO78.jpg",
+    "fetchedAt": 1798064806,
+    "overviewJa": "アポロとの死闘で判定負けしたロッキーは、危険なボクシングから足を洗い、恋人エイドリアンと結婚。正業に就いて家庭を築こうとするが、ボクシング一筋に生きてきた彼はどんな仕事をしてもうまくいかない。一方、無名のロッキーをKOできなかったアポロはチャンピオンとしてのプライドを打ち砕かれ、評価も人気も失っていた。復讐に燃えるアポロはマスコミを使ってロッキーを挑発、再戦のリングに引きずり上げようと画策する。",
+    "posterJa": "https://image.tmdb.org/t/p/w342/fyUhjrEUGfy23b4eDk9S1o4tcWK.jpg",
+    "titleJa": "ロッキー2"
+  },
+  "movie/1375": {
+    "backdropJa": "https://image.tmdb.org/t/p/w780/zG8sOSReFKlBVz7k8hOXPjwoPxH.jpg",
+    "fetchedAt": 1798064806,
+    "overviewJa": "激戦を続けてきた影響で脳に損傷が見つかり、ボクシングからの引退を余儀なくされたロッキー。その上税理士の財産使い込みが発覚、破産したロッキーはかつて暮らした下町で無一文から再出発することになる。そんなある日、彼の前に若いボクサー、トミーが現われる。粗削りながらその才能に気付いたロッキーはトレーナーを引き受け、トミーは気鋭のボクサーに成長。だがマスコミはトミーを「ロッキーの操り人形」と書き立てる。",
+    "posterJa": "https://image.tmdb.org/t/p/w342/mWDInZoqlZDbU5zwDoKbbAukYZv.jpg",
+    "titleJa": "ロッキー5／最後のドラマ"
+  },
   "movie/14069": {
     "backdropJa": "https://image.tmdb.org/t/p/w780/6m2qbAqSMJTX4HUwRvVEQI6ioiO.jpg",
     "fetchedAt": 1795674590,
@@ -195,6 +223,13 @@
     "posterJa": "https://image.tmdb.org/t/p/w342/13bMTJ1juZcfgBweJY6wqv9l9iq.jpg",
     "titleJa": "Hit and Run"
   },
+  "movie/15212": {
+    "backdropJa": "https://image.tmdb.org/t/p/w780/soXbrOOu5mo1hK1i4fPhSF76C9r.jpg",
+    "fetchedAt": 1798064806,
+    "overviewJa": "",
+    "posterJa": "https://image.tmdb.org/t/p/w342/wPsu2NM0eUpoqycgjjnRJIwxK13.jpg",
+    "titleJa": "スピーシーズ4 新種覚醒"
+  },
   "movie/1541": {
     "backdropJa": "https://image.tmdb.org/t/p/w780/u49EZzHvGCNrHdQxkc3hhLmQEPP.jpg",
     "fetchedAt": 1795674592,
@@ -208,6 +243,13 @@
     "overviewJa": "",
     "posterJa": "https://image.tmdb.org/t/p/w342/cwdkIY8ry5NbXIhAzqIeNaQHIsL.jpg",
     "titleJa": "aespa: Amazon Music Live"
+  },
+  "movie/15867": {
+    "backdropJa": "https://image.tmdb.org/t/p/w780/pW5UUdIWYfDWk2BAOR0fspYGb7q.jpg",
+    "fetchedAt": 1798064806,
+    "overviewJa": "ロングアイランドの高級住宅地。いかにも落ち着き払った環境に住む、30年連れ添った両親に突然別居話が持ち上がる。ショックで、インテリア・デザイナーの母は自殺未遂。三人の娘たちは、愛人を作った父の無責任をなじるが、父の連れてきたその人は不思議な個性の持ち主だった。あらためて、夫と妻、親子の関係を問いただす彼ら…。",
+    "posterJa": "https://image.tmdb.org/t/p/w342/npK8kUELuEdnaoLiOm8oIY7EZuE.jpg",
+    "titleJa": "インテリア"
   },
   "movie/1593": {
     "backdropJa": "https://image.tmdb.org/t/p/w780/1ZVlzOBYCggLzvVYHK7Im6LohjC.jpg",
@@ -279,6 +321,13 @@
     "posterJa": "https://image.tmdb.org/t/p/w342/a2GkHcioc2QEFJbQk1NTB85u3vD.jpg",
     "titleJa": "若き勇者たち"
   },
+  "movie/206647": {
+    "backdropJa": "https://image.tmdb.org/t/p/w780/cCKU3EuiSKt6xsOI6gg5kiFgZYm.jpg",
+    "fetchedAt": 1798064806,
+    "overviewJa": "ボンドは、少年時代の思い出が詰まった生家“スカイフォール”で焼け残った写真を受け取る。彼はMが止めるのも無視して、その写真の謎を解き明かすため単身メキシコとローマを訪れる。死んだ犯罪者の妻ルチアと滞在先で巡り合ったボンドは、悪の組織スペクターの存在を確信する。",
+    "posterJa": "https://image.tmdb.org/t/p/w342/yXGsZziGymwL7fOVWLh76RqUJsi.jpg",
+    "titleJa": "007 スペクター"
+  },
   "movie/218": {
     "backdropJa": "https://image.tmdb.org/t/p/w780/ffdqHMWkh1h9MABwIfbfRJhgFW6.jpg",
     "fetchedAt": 1795674593,
@@ -292,6 +341,13 @@
     "overviewJa": "1980年代初めの釜山。学歴はないが、様々な案件を抱える売れっ子、税務弁護士ソン・ウソク（ソン・ガンホ）。大手企業からのスカウトを受け、全国区の弁護士デビューを目の前にしていた。ある日、駆け出しの頃にお世話になったクッパ店の息子ジヌ（イム・シワン）が事件に巻き込まれ、裁判を控えているという情報を耳にする。クッパ店の店主スネ（キム・ヨンエ）の切実な訴えを無視出来ず、拘置所の面会に行くが、そこで待ち受けていたジヌの信じがたい姿に衝撃を受ける。多くの弁護士が引き受けようとしない事件の弁護を請け負うことに決めるが…。",
     "posterJa": "https://image.tmdb.org/t/p/w342/ssEGEumONVG0hGhVN2mAfDHC15D.jpg",
     "titleJa": "弁護人"
+  },
+  "movie/243938": {
+    "backdropJa": "https://image.tmdb.org/t/p/w780/iz0gx0msnS2G2vUcmigSE7aN4CL.jpg",
+    "fetchedAt": 1798064806,
+    "overviewJa": "",
+    "posterJa": "https://image.tmdb.org/t/p/w342/6tNu7RUNQjClT95EjH3bE1JnIbh.jpg",
+    "titleJa": "オフロでGO!!!!! タイムマシンはジェット式2"
   },
   "movie/26299": {
     "backdropJa": "https://image.tmdb.org/t/p/w780/d3Hzfh0hkrjAlHzJimKQngOF6F2.jpg",
@@ -328,6 +384,13 @@
     "posterJa": "https://image.tmdb.org/t/p/w342/bjIqlIytjX12HQo8d0neb5ma2Dz.jpg",
     "titleJa": "ミュータント・ニンジャ・タートルズ：影＜シャドウズ＞"
   },
+  "movie/30924": {
+    "backdropJa": "https://image.tmdb.org/t/p/w780/5D8eHgaABW8sAtKu5BzHE5Gnm1m.jpg",
+    "fetchedAt": 1798064806,
+    "overviewJa": "中年兄妹が経営するモーテルでは、自家製ソーセージやベーコンが大評判。しかし、その材料は罪もない旅行者だった。彼らは兄妹に捕らえられると、声帯を掻き切られ、裏の畑に頭だけ出して埋められてしまう。収穫の時期が来ると、そのクビにロープを引っ掛けられ……。「悪魔のいけにえ」以降、ホラーの定番ともなった“立ち寄った一軒家で待つ恐怖”を描いた作品だが、素人臭い演出の目立つ作品が多い中、「恐竜の島」「地底王国」のベテラン、Ｋ・コナーが手堅く演出しており、最後まで飽きさせない。ブタの仮面を始め、数々の小道具もユニーク。「悪魔のいけにえ２」に先駆け、チェーンソー・チャンバラも有り！",
+    "posterJa": "https://image.tmdb.org/t/p/w342/sb63i9ZDqin0Mh37B5sLiZSQY6A.jpg",
+    "titleJa": "地獄のモーテル"
+  },
   "movie/31945": {
     "backdropJa": "https://image.tmdb.org/t/p/w780/qcxXFE9XEfnyUmAdbvtJqXYtAqc.jpg",
     "fetchedAt": 1797718522,
@@ -356,12 +419,33 @@
     "posterJa": "https://image.tmdb.org/t/p/w342/5jViQ0KAQZlbiARQd6eenE8NkZi.jpg",
     "titleJa": "グリンチ"
   },
+  "movie/36557": {
+    "backdropJa": "https://image.tmdb.org/t/p/w780/mXFmGlMCgTIOyHaGmQG1Hb6Rv2m.jpg",
+    "fetchedAt": 1798064806,
+    "overviewJa": "内部汚職の根を絶ち、殺しのライセンス・00（ダブルオー）を得たボンドはマダガスカルである男の監視をしていた。その男の携帯電話から得た情報、「エリプシス」の糸を手繰りバハマへ。そこでメッセージの送信者で、武器の売人のディミトリオスおよびその妻ソランジュと接触。マイアミ国際空港で披露される超大型旅客機の爆破計画を知る。この計画に絡んでいるとしてル・シッフルという男の情報をMから得る。ル・シッフルは世界各国のテロ組織から預かった資金をマネーロンダリングしつつ運用しており、旅客機製造会社の株のカラ売りを仕込んだ上で、同社が製造した超大型旅客機をお披露目式で爆破して、巨額の利益を得ようとしていた。しかし爆破をボンドに阻止されたことで大金を失い、テロ組織に返却する資金を取り戻そうとモンテネグロの「カジノ・ロワイヤル」にて開催されるポーカーゲームに参加することになった。ボンドはそのゲームに参加し、国の資金を使ってテロ資金稼ぎを阻止するよう命じられ、監視役として送られて来た金融活動部（FATF）のヴェスパー・リンドとともにゲームへ挑む。",
+    "posterJa": "https://image.tmdb.org/t/p/w342/gpjZyQIKV6HtvP6heaTm3qPjhzk.jpg",
+    "titleJa": "007／カジノ・ロワイヤル"
+  },
   "movie/36576": {
     "backdropJa": "https://image.tmdb.org/t/p/w780/gBLmWgSDwAXhWMMPO7yXocuE1PC.jpg",
     "fetchedAt": 1797546072,
     "overviewJa": "シリーズの主人公であるクルーゾー警部を長年演じ続けたＰ・セラーズの死後、別のキャラクターを立てて製作された作品。シリーズの正当な流れに属してはいるが、趣はまるで異なり、ちょっと間の抜けた刑事が快盗ピンク・パンサーを追跡するという構成になっている。セラーズの抜けた穴はあまりに大きく、それを埋める映画にはならなかった。唯一笑えるのは、保養地の温泉に、００７の疲れを癒すためにロジャー・ムーアがお忍びで来ているという設定で、何と本人がゲスト出演、主役の刑事と一緒に温泉につかっているという不思議な場面が展開されている。",
     "posterJa": "https://image.tmdb.org/t/p/w342/ddC1WqLtttkEkIIguifkP7jbGqw.jpg",
     "titleJa": "ピンク・パンサー５／クルーゾーは二度死ぬ"
+  },
+  "movie/36669": {
+    "backdropJa": "https://image.tmdb.org/t/p/w780/orI5mvpksYIlhJqzdmeipys6sHQ.jpg",
+    "fetchedAt": 1798064806,
+    "overviewJa": "ボンドは北朝鮮側の非武装地帯にある基地で、アフリカから不正輸出されたダイヤモンドと引き換えに武器の密輸を行なっていたムーン大佐抹殺の任務を遂行した直後、彼の父であるムーン将軍に捕らわれ、長きに渡る監禁・拷問を受ける。  14ヶ月後、中華人民共和国の諜報員3名を殺害したのち、逮捕されたムーン大佐の側近のザオとの捕虜交換が行われ、ようやくMのもとに戻れたボンドは思いがけない言葉を耳にする。それは00（ダブルオー）ナンバーの剥奪だった。1週間前に北朝鮮内部に潜り込んでいたアメリカの工作員が処刑され、ボンドが居た収容所から情報が発信された事から、北朝鮮での拷問でボンドが機密事項を洩らしたのが原因だと疑うアメリカはこれ以上の情報漏れを恐れザオとの交換でボンドを連れ戻したのだという。ボンドを疑うMは、ボンドの00ナンバー剥奪という決断に至ったのだ。  この結果に納得のいかないボンドは、自らのプライドと00ナンバーを取り戻すべく単身でMたちのもとから脱出。香港を拠点に活動する中国の諜報員ミスター・チャンの協力のもと、ザオがキューバに潜伏中との情報をつかみ、キューバに飛ぶ。そこでアメリカ国家安全保障局（NSA）の諜報員ジンクスと遭遇する。",
+    "posterJa": "https://image.tmdb.org/t/p/w342/t4iODyyV8q9AchQBkwkIU8RpsJ.jpg",
+    "titleJa": "007／ダイ・アナザー・デイ"
+  },
+  "movie/370172": {
+    "backdropJa": "https://image.tmdb.org/t/p/w780/x9td0NQha0t44K2qgcMipLOGjVi.jpg",
+    "fetchedAt": 1798064806,
+    "overviewJa": "ボンドは00エージェントを退き、ジャマイカで静かに暮らしていた。しかし、CIAの旧友フィリックスが助けを求めてきたことで平穏な生活は突如終わってしまう。誘拐された科学者の救出という任務は、想像を遥かに超えた危険なものとなり、やがて、凶悪な最新技術を備えた謎の黒幕を追うことになる。",
+    "posterJa": "https://image.tmdb.org/t/p/w342/ttGLPFamWLHf3OuwmtmAkRm472R.jpg",
+    "titleJa": "007／ノー・タイム・トゥ・ダイ"
   },
   "movie/38317": {
     "backdropJa": "https://image.tmdb.org/t/p/w780/rzTw6K1TbmF8qCUHWFrGhgXkBp5.jpg",
@@ -467,6 +551,13 @@
     "overviewJa": "ニューオーリンズの実業家マイケルは、愛妻エリザベスとの結婚10周年を祝うパーティーを開き、友人たちから祝福される。ところがその晩、エリザベスと娘のエイミーが何者かに誘拐され、犯人と人質の乗る車が警察の追跡を受けて逃走中、川の中へ転落。愛する妻子を失って、マイケルの運命は一気に暗転する。それから16年後、イタリアのフィレンツェを訪れた彼は、亡き妻にうり二つの女性と出会い、驚く。",
     "posterJa": "https://image.tmdb.org/t/p/w342/xLGFYxFg7ZT92tjVN56Qqrr2kdK.jpg",
     "titleJa": "愛のメモリー"
+  },
+  "movie/480530": {
+    "backdropJa": "https://image.tmdb.org/t/p/w780/9il7qNbeYnPMYlutsVYDsj4hRyb.jpg",
+    "fetchedAt": 1798064806,
+    "overviewJa": "ロッキー(シルヴェスター・スタローン)の指導を受け、ついに世界チャンピオンになったアドニス(マイケル・B・ジョーダン)に、リングで父アポロの命を奪ったイワン・ドラゴの息子ヴィクターが挑戦状をたたきつける。ロッキーの反対を押し切り、父のリベンジを誓い試合に臨んだアドニスは、ヴィクターの反則行為によって勝利する。しかしアドニスは、ボクサーとしてその結果に納得できなかった。",
+    "posterJa": "https://image.tmdb.org/t/p/w342/sXrnArtAMFNvISbOJitRLAbsTWw.jpg",
+    "titleJa": "クリード 炎の宿敵"
   },
   "movie/4929": {
     "backdropJa": "https://image.tmdb.org/t/p/w780/z1mGshfVVUNyjeLaqSzO56ROGk6.jpg",
@@ -608,6 +699,13 @@
     "posterJa": "https://image.tmdb.org/t/p/w342/sFBDjWdw8gHSI2dMivP7H52iwvp.jpg",
     "titleJa": "ダーク・ハーヴェスト"
   },
+  "movie/677179": {
+    "backdropJa": "https://image.tmdb.org/t/p/w780/gOIztYywR291pC4k3IpDq7Vj3Kj.jpg",
+    "fetchedAt": 1798064806,
+    "overviewJa": "ロッキーの魂を引き継いだチャンプ、クリードの前に刑務所から出所した幼馴染デイミアンが現れる。2人はかつて家族同然の仲間であったが、デイムはクリードの少年時代のある過ちによって18年間の服役を強いられ、復讐心に燃えていた。クリードは封印してきた自らの過去に決着をつけるべく、宿敵デイムとの戦いに向けて猛トレーニングを開始する。",
+    "posterJa": "https://image.tmdb.org/t/p/w342/eSme8fXX7IQVVEht3d5FpAKCY6c.jpg",
+    "titleJa": "クリード 過去の逆襲"
+  },
   "movie/691": {
     "backdropJa": "https://image.tmdb.org/t/p/w780/lhPq8R8qgoyLNWvVTiqZSkYGLPX.jpg",
     "fetchedAt": 1795674594,
@@ -720,6 +818,27 @@
     "posterJa": "https://image.tmdb.org/t/p/w342/luWboioLUipYdlcfolprXoMi2Fm.jpg",
     "titleJa": "太陽の帝王"
   },
+  "movie/8012": {
+    "backdropJa": "https://image.tmdb.org/t/p/w780/wiZT8DVmAZNwmqd8G3QjWZ1mpLB.jpg",
+    "fetchedAt": 1798064806,
+    "overviewJa": "マイアミで取立屋を行っているチリ・パーマーは無類の映画好き。ボスが急死したため、彼らの組織は悪党レイの傘下に入ることになったが、チリを嫌うレイは彼に取り立ての難しい仕事をまわす。飛行機事故で死んだ事になっているクリーニング屋レオの足どりを追ってベガスに赴いたチリは、レオの情報と引き換えにハリウッドのB級映画プロデューサー、ハリーからの借金回収を頼まれる。だが愛人カレンの家に押し入ったチリとハリーは意気投合し、いっしょに映画を作る話で盛り上がる。だがハリーは、ヤバイ商売で有名な会社から渡されていた映画資金を使い込んでいたのだ……。",
+    "posterJa": "https://image.tmdb.org/t/p/w342/Auq9issd0aZWqtGzkCnoWDNVP8W.jpg",
+    "titleJa": "ゲット・ショーティ"
+  },
+  "movie/8051": {
+    "backdropJa": "https://image.tmdb.org/t/p/w780/q8GwhIAttJwqmjDtbLW8JvEMMdw.jpg",
+    "fetchedAt": 1798064806,
+    "overviewJa": "気の強い姉たちに囲まれて育ち、女性不信に陥ったバリー。そんな彼だったが、姉エリザベスの同僚リナと惹かれ合うように。次第に心の距離を近づけ合うバリーだったが、なんとなく利用したテレフォン・セックスのサービスをめぐるトラブルに巻き込まれる。",
+    "posterJa": "https://image.tmdb.org/t/p/w342/2ude0tvEuuRWc6VPCRr0FbEFOuI.jpg",
+    "titleJa": "パンチドランク・ラブ"
+  },
+  "movie/809": {
+    "backdropJa": "https://image.tmdb.org/t/p/w780/b33E34IywGC4NWYY3G1ck7uehNF.jpg",
+    "fetchedAt": 1798064806,
+    "overviewJa": "旅の末、フィオナの呪いを解き、無事に結婚したシュレックとフィオナ。幸せな日々を送っていたが、ある日フィオナの両親から、結婚の祝いを行うので来る様にとの手紙が届く。嫌われるに決まっていると最初は渋っていたシュレックだが、同じく結婚したドラゴンと近頃気まずいというドンキーと共に仕方なくフィオナの故郷「遙か彼方の王国」に旅立ち、到着するもシュレックの予想通り、シュレックや怪物姿のフィオナを見た両親はびっくりし、怪物という偏見と考えが合わないことでシュレックと国王は喧嘩をしてしまう。",
+    "posterJa": "https://image.tmdb.org/t/p/w342/aJvc39zXKK6ZrWglpsoKt6bXeJO.jpg",
+    "titleJa": "シュレック2"
+  },
   "movie/80987": {
     "backdropJa": "https://image.tmdb.org/t/p/w780/9O5Nqzt9fqJEpF5UC0RbpFYyu6w.jpg",
     "fetchedAt": 1795674595,
@@ -810,6 +929,13 @@
     "overviewJa": "心理療法室の院長である窪司朗（玉木宏）の家族は以前交通事故に遭い、娘の花（南沙良）は心に傷を抱えていた。司朗の足には後遺症が残り、妻（桜井ユキ）は昏睡（こんすい）状態で、花の妹は顔に重度のやけどを負っていた。そこに、自身の母の心神喪失の原因を探る高校生の四井純（大西流星）が花のもとを訪れ、二人は親しくなっていく。そんなある日、5年間の昏睡（こんすい）状態から突然目覚めた花の母を司朗が家に連れて帰る。",
     "posterJa": "https://image.tmdb.org/t/p/w342/e9En73DrHSDp9F4gIJ0bWR7a83y.jpg",
     "titleJa": "この子は邪悪"
+  },
+  "tv/103302": {
+    "backdropJa": "https://image.tmdb.org/t/p/w780/eSVvx8xys2NuFhl8fevXt41wX7v.jpg",
+    "fetchedAt": 1798064806,
+    "overviewJa": "バッファロー・ビル事件の1年後、FBI捜査官クラリス・スターリングが新たな事件に挑む。",
+    "posterJa": "https://image.tmdb.org/t/p/w342/7OFxU0bBO0HDL4klXmM1ahJPbv8.jpg",
+    "titleJa": "クラリス"
   },
   "tv/122194": {
     "backdropJa": "https://image.tmdb.org/t/p/w780/aP0V3qTB1iy3JW90EKVpLPNhMia.jpg",
@@ -908,6 +1034,13 @@
     "overviewJa": "訴える方も訴えられる方もどっちもどっち…なんとも扱いに困る相談が、ここ白石誠法律事務所に持ち込まれる。所長は正義と人権を掲げる実力派弁護士・白石。ある日そこへ、司法修習明けの新米弁護士・武田真実が、尊敬する白石の下で働きたいとやって来た。白石所長や、先輩敏腕弁護士・加藤徹子、事務員の夕花に武田が挨拶していると、何やら外が騒がしくなる。事務所ビルの屋上で自殺騒ぎが起こっていたのだ。早速駆けつけ、自殺しようとしている男を必死で説得する武田たちの前に、“弁護士のくず”九頭元人が現れた。彼は、拾った遺書を読み上げ男をバカにした挙句、「四の五の言わずスパッと逝け！」と口走る。 白石の指示で九頭とコンビを組むことになった武田は…。",
     "posterJa": "https://image.tmdb.org/t/p/w342/yKLzn0fY72BRSnaYNmbmbVlj9oJ.jpg",
     "titleJa": "弁護士のくず"
+  },
+  "tv/37425": {
+    "backdropJa": "https://image.tmdb.org/t/p/w780/l1KEw5O2Uw0DcrsHTBRuNtjXH64.jpg",
+    "fetchedAt": 1798064806,
+    "overviewJa": "「おごれる正社員は久しからず。」今や、ハケンなしに会社は回らない。例えば…、この大前春子「彼女の辞書に不可能と残業の文字はない」煩わしい人間関係は一切排除し３ヶ月の契約終了とともにどこへともなく去る。だが、スーパーハケン 大前春子がなぜ、非正規社員の道を選んだかは定かでないーー。",
+    "posterJa": "https://image.tmdb.org/t/p/w342/zdQ8H3PSdFtMwqaouq15N42rHCW.jpg",
+    "titleJa": "ハケンの品格"
   },
   "tv/37970": {
     "backdropJa": "https://image.tmdb.org/t/p/w780/oBDwfvDB1CHG8lvUgvoypPywOg7.jpg",
