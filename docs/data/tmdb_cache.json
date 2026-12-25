@@ -118,6 +118,13 @@
     "posterJa": "https://image.tmdb.org/t/p/w342/wJ62FzGeCAs6PjCIK1as6xzdIY5.jpg",
     "titleJa": "チキ・チキ・バン・バン"
   },
+  "movie/1174928": {
+    "backdropJa": "https://image.tmdb.org/t/p/w780/ovVsituzSWyiwjykpTY0WCSS8e0.jpg",
+    "fetchedAt": 1798237593,
+    "overviewJa": "",
+    "posterJa": "https://image.tmdb.org/t/p/w342/qwO7vjOcmcGLGzirCILSqmQVa32.jpg",
+    "titleJa": "A Weekend to Forget"
+  },
   "movie/1175932": {
     "backdropJa": "https://image.tmdb.org/t/p/w780/rTTxCG3btsxfSMhgAUbwuSxy9OW.jpg",
     "fetchedAt": 1795674596,
@@ -580,6 +587,13 @@
     "posterJa": "https://image.tmdb.org/t/p/w342/bW9tePApxcM2QmvOgeEfQippM2I.jpg",
     "titleJa": "名もなき野良犬の輪舞"
   },
+  "movie/4551": {
+    "backdropJa": "https://image.tmdb.org/t/p/w780/rAx0aCQ6luULuUb8tW6CD1365Mh.jpg",
+    "fetchedAt": 1798237593,
+    "overviewJa": "倒産寸前のレコード会社を立て直すため、チリは無名シンガーを育てることに。しかし音楽業界はマフィアばりの争いが入り乱れ…。",
+    "posterJa": "https://image.tmdb.org/t/p/w342/wKtud2wsmiMwdjIQcBRcwyjYMj1.jpg",
+    "titleJa": "Be Cool／ビー・クール"
+  },
   "movie/4588": {
     "backdropJa": "https://image.tmdb.org/t/p/w780/lU1fQews2gye23PocVE48CsTmOQ.jpg",
     "fetchedAt": 1795819437,
@@ -1007,6 +1021,13 @@
     "posterJa": "https://image.tmdb.org/t/p/w342/e9En73DrHSDp9F4gIJ0bWR7a83y.jpg",
     "titleJa": "この子は邪悪"
   },
+  "movie/9682": {
+    "backdropJa": "https://image.tmdb.org/t/p/w780/dTDETgmTPeEbnI3cwfQhTETgygv.jpg",
+    "fetchedAt": 1798237593,
+    "overviewJa": "",
+    "posterJa": "https://image.tmdb.org/t/p/w342/9ePdNzKVvGHsMMphfS3HeoMvuEX.jpg",
+    "titleJa": "パルス"
+  },
   "tv/103302": {
     "backdropJa": "https://image.tmdb.org/t/p/w780/eSVvx8xys2NuFhl8fevXt41wX7v.jpg",
     "fetchedAt": 1798064806,
@@ -1056,6 +1077,13 @@
     "posterJa": "https://image.tmdb.org/t/p/w342/5ig1ecjRLxsJXsshLGEnkcN8b6a.jpg",
     "titleJa": "マイ・セカンド・アオハル"
   },
+  "tv/242335": {
+    "backdropJa": "https://image.tmdb.org/t/p/w780/swJOGQfWIh5mmpjzRGckRqcvm1H.jpg",
+    "fetchedAt": 1798237593,
+    "overviewJa": "待ちに待った新婚生活を始めた春田と牧。だが、元上司・黒澤が家政夫としてやってきたことで、その生活に波乱の予感が訪れる。果たして恋の三角関係が再び勃発することになるのか?!",
+    "posterJa": "https://image.tmdb.org/t/p/w342/4l73v45bSTyKDzOttID5FXZoZAm.jpg",
+    "titleJa": "おっさんずラブ-リターンズ-"
+  },
   "tv/272451": {
     "backdropJa": "https://image.tmdb.org/t/p/w780/iTzIuyLjSrZCKXra39bFTXIPlBh.jpg",
     "fetchedAt": 1795819438,
@@ -1091,12 +1119,26 @@
     "posterJa": "https://image.tmdb.org/t/p/w342/pnzaHNqab5ImCcKVLN0Zfd3a27n.jpg",
     "titleJa": "MrBeast: Extreme Survival!"
   },
+  "tv/311355": {
+    "backdropJa": "https://image.tmdb.org/t/p/w780/zH1nfoj7QxYzam2xVK0er39S9N2.jpg",
+    "fetchedAt": 1798237593,
+    "overviewJa": "",
+    "posterJa": "https://image.tmdb.org/t/p/w342/eOPM31IvNb00S46OM4gLiogM4qj.jpg",
+    "titleJa": "MrBeast: Luxury Experiences!"
+  },
   "tv/311376": {
     "backdropJa": "https://image.tmdb.org/t/p/w780/xeZk5bgHge5tORht7yEDvcxJhxE.jpg",
     "fetchedAt": 1797632327,
     "overviewJa": "",
     "posterJa": "https://image.tmdb.org/t/p/w342/yP44m4GhXRIAIr8NgIDIONtD89.jpg",
     "titleJa": "MrBeast: Insane Competitions!"
+  },
+  "tv/311377": {
+    "backdropJa": "https://image.tmdb.org/t/p/w780/vEFUlo8wt8Iq8Qw29JpnF0zTc3F.jpg",
+    "fetchedAt": 1798237593,
+    "overviewJa": "",
+    "posterJa": "https://image.tmdb.org/t/p/w342/rHylzqnumGP3Gnh9GUFsK8zdMgD.jpg",
+    "titleJa": "MrBeast: Inspiring Stories!"
   },
   "tv/329645": {
     "backdropJa": "",

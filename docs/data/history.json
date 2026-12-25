@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-25T07:26:32.973478+09:00",
+  "updatedAt": "2026-12-26T07:26:32.067609+09:00",
   "seen": {
     "14625514": {
       "title": "バッドガイズ 2",
@@ -41,6 +41,10 @@
       "title": "007／ノー・タイム・トゥ・ダイ",
       "expiresDate": "2027-01-01"
     },
+    "2089": {
+      "title": "ロッキー2",
+      "expiresDate": "2027-01-01"
+    },
     "3373": {
       "title": "007／ロシアより愛をこめて",
       "expiresDate": "2027-01-01"
@@ -51,10 +55,6 @@
     },
     "2747": {
       "title": "パンチドランク・ラブ",
-      "expiresDate": "2027-01-01"
-    },
-    "2089": {
-      "title": "ロッキー2",
       "expiresDate": "2027-01-01"
     },
     "1596": {
@@ -93,6 +93,10 @@
       "title": "RENT／レント",
       "expiresDate": "2027-01-01"
     },
+    "1460628": {
+      "title": "クリード 過去の逆襲",
+      "expiresDate": "2027-01-01"
+    },
     "5276": {
       "title": "ゲット・ショーティ",
       "expiresDate": "2027-01-01"
@@ -107,10 +111,6 @@
     },
     "14441": {
       "title": "インテリア",
-      "expiresDate": "2027-01-01"
-    },
-    "1460628": {
-      "title": "クリード 過去の逆襲",
       "expiresDate": "2027-01-01"
     },
     "3706": {
@@ -161,6 +161,10 @@
       "title": "ピンクパンサー２",
       "expiresDate": "2027-01-01"
     },
+    "6207": {
+      "title": "Be Cool／ビー・クール",
+      "expiresDate": "2027-01-01"
+    },
     "3305": {
       "title": "ロッキー5／最後のドラマ",
       "expiresDate": "2027-01-01"
@@ -189,6 +193,10 @@
       "title": "スピーシーズ2",
       "expiresDate": "2027-01-01"
     },
+    "11274": {
+      "title": "パルス",
+      "expiresDate": "2027-01-01"
+    },
     "29328": {
       "title": "ピンク・パンサー５／クルーゾーは二度死ぬ",
       "expiresDate": "2027-01-01"
@@ -209,9 +217,25 @@
       "title": "MrBeast: Insane Competitions!",
       "expiresDate": "2027-01-01"
     },
+    "24811740": {
+      "title": "MrBeast: Inspiring Stories!",
+      "expiresDate": "2027-01-01"
+    },
+    "24811842": {
+      "title": "MrBeast: Luxury Experiences!",
+      "expiresDate": "2027-01-01"
+    },
     "2540": {
       "title": "ターミネーター：ニュー・フェイト",
       "expiresDate": "2027-01-05"
+    },
+    "24608799": {
+      "title": "おっさんずラブ-リターンズ-",
+      "expiresDate": "2027-01-06"
+    },
+    "6097299": {
+      "title": "A Weekend to Forget",
+      "expiresDate": "2027-01-06"
     },
     "14625224": {
       "title": "Sarah's Oil",
@@ -219,5 +243,8 @@
     }
   },
   "watchlistMilestones": {},
-  "urgentNotified": []
+  "urgentNotified": [
+    "14625514",
+    "24274"
+  ]
 }
